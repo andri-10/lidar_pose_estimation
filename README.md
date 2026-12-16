@@ -40,6 +40,16 @@ slides: [`docs/ISCF Final Presentation.pdf`](docs/ISCF%20Final%20Presentation.pd
 https://github.com/user-attachments/assets/1441b410-252a-4e78-b65b-317587027f57
 
 
+## Data
+
+Real LiDAR captures of the cube were collected on the physical rig. A larger training set was then generated synthetically from those real captures.
+
+## Contributions
+
+**Andri Halili:** synthetic data generation (based on the real captures), model training and ONNX export, ROS 2 integration, and end-to-end system integration (LiDAR, conveyor control, inference, visualization).
+
+---
+
 ## Repository Structure
 ```
 ├── README.md
