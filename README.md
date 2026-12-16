@@ -15,7 +15,7 @@ Capture is operator-triggered (Enter = capture a slice and advance the conveyor,
 
 ## Results
 
-Held-out test set, mean absolute error (MAE), from `model/outputs/metrics.json`:
+Mean absolute error (MAE) on the held-out test split of the project dataset (real captures plus synthetic samples generated from them), from `model/outputs/metrics.json`:
 
 | | x | y | z | Overall |
 |---|---|---|---|---|
